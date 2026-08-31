@@ -694,29 +694,17 @@
                       "type": "string"
                     },
                     "company": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "blog": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "uri"
                     },
                     "location": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "email": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "email"
                     },
                     "twitter_username": {
@@ -1282,29 +1270,17 @@
                       "type": "string"
                     },
                     "company": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "blog": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "uri"
                     },
                     "location": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "email": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "email"
                     },
                     "twitter_username": {
@@ -1923,29 +1899,17 @@
                       "type": "string"
                     },
                     "company": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "blog": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "uri"
                     },
                     "location": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "email": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "email"
                     },
                     "twitter_username": {
@@ -2461,29 +2425,17 @@
                       "type": "string"
                     },
                     "company": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "blog": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "uri"
                     },
                     "location": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "email": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "email"
                     },
                     "twitter_username": {
@@ -5364,29 +5316,17 @@
                       "type": "string"
                     },
                     "company": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "blog": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "uri"
                     },
                     "location": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "email": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "email"
                     },
                     "twitter_username": {
@@ -5996,29 +5936,17 @@
                       "type": "string"
                     },
                     "company": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "blog": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "uri"
                     },
                     "location": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "email": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "email"
                     },
                     "twitter_username": {
@@ -6533,29 +6461,17 @@
                       "type": "string"
                     },
                     "company": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "blog": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "uri"
                     },
                     "location": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
+                      "type": "string"
                     },
                     "email": {
-                      "type": [
-                        "string",
-                        "null"
-                      ],
+                      "type": "string",
                       "format": "email"
                     },
                     "twitter_username": {
@@ -9419,29 +9335,17 @@
                         "type": "string"
                       },
                       "company": {
-                        "type": [
-                          "string",
-                          "null"
-                        ]
+                        "type": "string"
                       },
                       "blog": {
-                        "type": [
-                          "string",
-                          "null"
-                        ],
+                        "type": "string",
                         "format": "uri"
                       },
                       "location": {
-                        "type": [
-                          "string",
-                          "null"
-                        ]
+                        "type": "string"
                       },
                       "email": {
-                        "type": [
-                          "string",
-                          "null"
-                        ],
+                        "type": "string",
                         "format": "email"
                       },
                       "twitter_username": {
